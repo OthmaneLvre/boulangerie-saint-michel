@@ -1,0 +1,78 @@
+
+/* =========================================
+   BOULANGERIE SAINT-MICHEL
+   Design tokens
+   OL Creative Studio
+   ========================================= */
+
+:root {
+
+    /* Identité visuelle */
+    --color-brand-brown: #35271E;
+    --color-brand-gold: #A67C52;
+    --color-brand-cream: #F6F2E7;
+
+    /* Couleurs fonctionnelles */
+    --color-primary: var(--color-brand-brown);
+    --color-primary-dark: #241A14;
+    --color-secondary: var(--color-brand-cream);
+    --color-accent: var(--color-brand-gold);
+
+    --color-background: var(--color-brand-cream);
+    --color-surface: #FFFCF7;
+    --color-text: var(--color-brand-brown);
+    --color-text-light: #706257;
+    --color-border: #DDD3C3;
+    --color-footer: var(--color-brand-brown);
+
+    --color-white: #FFFFFF;
+    --color-success: #356B45;
+    --color-error: #A33131;
+
+    /* Typographies */
+    --font-heading: "Cormorant Garamond", Georgia, serif;
+    --font-main: "Manrope", Arial, sans-serif;
+
+    /* Graisses */
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /* Espacements */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    --space-2xl: 4rem;
+    --space-3xl: 6rem;
+    --space-4xl: 8rem;
+
+    /* Layout */
+    --container-width: 1280px;
+    --container-padding: clamp(1.25rem, 4vw, 3rem);
+    --section-padding: clamp(4rem, 8vw, 8rem);
+    --header-height: 100px;
+
+    /* Bordures */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+    --radius-full: 999px;
+
+    /* Ombres */
+    --shadow-sm: 0 4px 16px rgba(53, 39, 30, 0.06);
+    --shadow-md: 0 12px 32px rgba(53, 39, 30, 0.10);
+    --shadow-lg: 0 24px 64px rgba(53, 39, 30, 0.14);
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition: 300ms ease;
+    --transition-slow: 600ms ease;
+
+    /* Superposition */
+    --z-header: 100;
+    --z-overlay: 200;
+    --z-modal: 300;
+}
