@@ -605,3 +605,314 @@
     }
 
 }
+
+
+/* =========================================
+   GALERIE
+   ========================================= */
+
+.gallery {
+    position: relative;
+
+    padding-block: var(--section-padding);
+
+    background-color: var(--color-brand-ivory);
+}
+
+
+/* =========================================
+   En-tête éditorial
+   ========================================= */
+
+.gallery-heading {
+    align-items: flex-start;
+
+    max-width: 850px;
+    margin: 0 0 clamp(2.5rem, 5vw, 4rem);
+
+    text-align: left;
+}
+
+.gallery-title {
+    margin: 0;
+
+    color: var(--color-brand-brown);
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.75rem, 4.5vw, 4.5rem);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+}
+
+.gallery-title em {
+    display: block;
+
+    margin-top: 0.1em;
+
+    font-weight: var(--font-weight-medium);
+    font-style: italic;
+}
+
+.gallery-heading .section-description {
+    max-width: 540px;
+
+    color: var(--color-text-light);
+}
+
+
+/* =========================================
+   Mosaïque photographique
+   ========================================= */
+
+.gallery-mosaic {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, clamp(180px, 20vw, 280px));
+
+    gap: clamp(0.75rem, 1.5vw, 1.25rem);
+}
+
+.gallery-tile {
+    position: relative;
+
+    display: block;
+
+    min-width: 0;
+    min-height: 0;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    border: 0;
+    border-radius: 0;
+
+    background-color: var(--color-brand-brown);
+
+    font-family: inherit;
+    text-align: left;
+
+    cursor: zoom-in;
+}
+
+.gallery-tile--featured {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-tile--wide {
+    grid-column: span 2;
+}
+
+.gallery-tile img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform var(--transition-slow);
+}
+
+
+/* =========================================
+   Légendes et interactions
+   ========================================= */
+
+.gallery-tile-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 0.75rem;
+    padding: clamp(0.75rem, 2vw, 1.5rem);
+
+    background: linear-gradient(
+        to top,
+        rgba(36, 26, 20, 0.8),
+        transparent 65%
+    );
+
+    color: var(--color-white);
+
+    pointer-events: none;
+}
+
+.gallery-tile-caption {
+    font-family: var(--font-heading);
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.2;
+}
+
+.gallery-tile-icon {
+    position: relative;
+
+    flex-shrink: 0;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 50%;
+
+    transition:
+        background-color var(--transition),
+        color var(--transition);
+}
+
+.gallery-tile-icon::before,
+.gallery-tile-icon::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 14px;
+    height: 1px;
+
+    background-color: currentColor;
+
+    transform: translate(-50%, -50%);
+}
+
+.gallery-tile-icon::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.gallery-tile:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    .gallery-tile:hover img {
+        transform: scale(1.045);
+    }
+
+    .gallery-tile:hover .gallery-tile-icon {
+        background-color: var(--color-brand-cream);
+        color: var(--color-brand-brown);
+    }
+
+}
+
+.gallery-note {
+    margin: 1.25rem 0 0;
+
+    color: var(--color-text-light);
+
+    font-size: 0.8rem;
+    font-style: italic;
+    text-align: right;
+}
+
+
+/* =========================================
+   Responsive tablette
+   ========================================= */
+
+@media (max-width: 992px) {
+
+    .gallery-mosaic {
+        grid-template-rows: repeat(2, 200px);
+    }
+
+    .gallery-tile-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+
+/* =========================================
+   Responsive mobile
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .gallery {
+        padding-block: 3.5rem;
+    }
+
+    .gallery-heading {
+        margin-bottom: 2rem;
+    }
+
+    .gallery-title {
+        font-size: clamp(2.5rem, 9vw, 3.5rem);
+    }
+
+    .gallery-mosaic {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: auto;
+
+        gap: 0.75rem;
+    }
+
+    .gallery-tile {
+        aspect-ratio: 4 / 5;
+    }
+
+    .gallery-tile--featured {
+        grid-column: 1 / -1;
+        grid-row: auto;
+
+        aspect-ratio: 1;
+    }
+
+    .gallery-tile--wide {
+        grid-column: 1 / -1;
+
+        aspect-ratio: 16 / 9;
+    }
+
+    .gallery-tile-caption {
+        font-size: 1.25rem;
+    }
+
+    .gallery-tile-icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .gallery-tile-icon::before,
+    .gallery-tile-icon::after {
+        width: 10px;
+    }
+
+    .gallery-note {
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   Accessibilité
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-tile img,
+    .gallery-tile-icon {
+        transition: none;
+    }
+
+    .gallery-tile:hover img {
+        transform: none;
+    }
+
+}

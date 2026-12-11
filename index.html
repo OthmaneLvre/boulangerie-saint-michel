@@ -45,6 +45,7 @@
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/hero.css">
     <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/lightbox.css">
 
 </head>
 
@@ -549,32 +550,190 @@
         </section>
 
         <!-- Section galerie -->
-        <section id="gallery" class="gallery">
+        <section id="gallery" class="gallery" aria-labelledby="gallery-title">
             <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">L'univers de la boutique</p>
-                    <h2>Une galerie gourmandes et authentique</h2>
+
+                <div class="section-heading gallery-heading">
+                    <p class="section-subtitle">
+                        L'univers de la boutique
+                    </p>
+
+                    <h2 id="gallery-title" class="gallery-title">
+                        Un plaisir pour les yeux,
+                        <em>une invitation à la gourmandise.</em>
+                    </h2>
+
+                    <p class="section-description">
+                        Découvrez notre univers à travers quelques
+                        instants gourmands et authentiques.
+                    </p>
                 </div>
 
-                <div class="gallery-grid">
+                <div class="gallery-mosaic">
 
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery1.jpg" alt="Boulangerie">
-                    </div>
+                    <!-- Pâtisserie -->
+                    <button
+                        type="button"
+                        class="gallery-tile gallery-tile--featured"
+                        aria-label="Agrandir la photographie des pâtisseries"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-patisserie.webp"
+                            alt="Pâtisserie individuelle accompagnée d'un café"
+                            width="1400"
+                            height="1400"
+                            loading="lazy"
+                            decoding="async"
+                        >
 
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery2.jpg" alt="Pain">
-                    </div>
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Instants gourmands
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
 
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery3.jpg" alt="Viennoiseries">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery4.jpg" alt="Pâtisserie">
-                    </div>
+                    <!-- Boutique -->
+                    <button
+                        type="button"
+                        class="gallery-tile gallery-tile--wide"
+                        aria-label="Agrandir la photographie de la boutique"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-boutique.webp"
+                            alt="Étagères de boulangerie garnies de pains et viennoiseries"
+                            width="1400"
+                            height="934"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Notre univers
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
+
+                    <!-- Pains -->
+                    <button
+                        type="button"
+                        class="gallery-tile"
+                        aria-label="Agrandir la photographie des baguettes"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-pains.webp"
+                            alt="Baguettes dorées disposées côte à côte"
+                            width="1050"
+                            height="1400"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Le goût du pain
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
+
+                    <!-- Viennoiseries -->
+                    <button
+                        type="button"
+                        class="gallery-tile"
+                        aria-label="Agrandir la photographie des viennoiseries"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-viennoiseries.webp"
+                            alt="Assortiment de viennoiseries aux feuilletages dorés"
+                            width="787"
+                            height="1400"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Plaisirs feuilletés
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
+
                 </div>
+
+                <p class="gallery-note">
+                    Sélectionnez une photographie pour l'agrandir.
+                </p>
+
             </div>
         </section>
+
+        <!-- Lightbox de la galerie -->
+        <dialog
+            id="gallery-lightbox"
+            class="gallery-lightbox"
+            aria-label="Galerie photographique"
+        >
+            <div class="lightbox-content">
+
+                <button
+                    type="button"
+                    class="lightbox-close"
+                    aria-label="Fermer la galerie"
+                    autofocus
+                >
+                    <svg width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="1.5" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6L6 18"/>
+                    </svg>
+                </button>
+
+                <button
+                    type="button"
+                    class="lightbox-nav lightbox-prev"
+                    aria-label="Photographie précédente"
+                >
+                    <svg width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="1.5" aria-hidden="true">
+                        <path d="M15 5l-7 7 7 7"/>
+                    </svg>
+                </button>
+
+                <figure class="lightbox-figure">
+
+                    <img id="lightbox-image" alt="">
+
+                    <figcaption class="lightbox-meta" aria-live="polite">
+                        <span id="lightbox-caption"></span>
+                        <span id="lightbox-counter"></span>
+                    </figcaption>
+
+                </figure>
+
+                <button
+                    type="button"
+                    class="lightbox-nav lightbox-next"
+                    aria-label="Photographie suivante"
+                >
+                    <svg width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="1.5" aria-hidden="true">
+                        <path d="M9 5l7 7-7 7"/>
+                    </svg>
+                </button>
+
+            </div>
+        </dialog>
 
         <!-- Section contact -->
          <section id="contact" class="contact">
@@ -679,6 +838,7 @@
 
     <!-- JavaScript -->
     <script src="js/navigation.js" defer></script>
+    <script src="js/gallery.js" defer></script>
     <script src="js/main.js" defer></script>
 </body>
 </html>
