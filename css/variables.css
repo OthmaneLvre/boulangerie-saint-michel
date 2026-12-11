@@ -77,7 +77,4 @@
     --z-overlay: 200;
     --z-modal: 300;
 
-    /* Compatibilité avec les anciens styles */
-    --radius: var(--radius-lg);
-    --shadow: var(--shadow-md);
 }
