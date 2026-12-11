@@ -1,54 +1,101 @@
 <?php
 
-// Vérifie que la requête est en POST
-if ($_SERVER["REQUEST_METHOD"] !== "POST") {
-    http_response_code(405);
-    echo "Méthode non autorisée.";
+declare(strict_types=1);
+
+header('Content-Type: text/plain; charset=UTF-8');
+header('X-Content-Type-Options: nosniff');
+
+// Réponse HTTP
+function respond(int $status, string $message): void
+{
+    http_response_code($status);
+    echo $message;
     exit;
 }
 
-// Nettoyage des données
-function cleanInput($data) {
-    return htmlspecialchars(trim($data));
+// Vérification de la méthode HTTP
+if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+    header('Allow: POST');
+    respond(405, 'Méthode non autorisée.');
 }
 
-$name = cleanInput($_POST["name"] ?? "");
-$email = cleanInput($_POST["email"] ?? "");
-$message = cleanInput($_POST["message"] ?? "");
+// Récupération sécurisée des données
+function getInput(string $key): string
+{
+    $value = $_POST[$key] ?? '';
 
-// Validtion simple
-$errors = [];
-
-if (empty($name)) {
-    $errors[] = "Le nom est requis.";
+    return is_string($value) ? trim($value) : '';
 }
 
-if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    $errors[] = "Email invalide.";
+$name = getInput('name');
+$email = getInput('email');
+$message = getInput('message');
+$website = getInput('website');
+
+// Protection antispam : honeypot
+if ($website !== '') {
+    respond(400, 'Requête invalide.');
 }
 
-if (!empty($message)) {
-    $errors[] = "Le message est requis.";
+// Validation du nom
+if ($name === '' || mb_strlen($name) > 100) {
+    respond(422, 'Veuillez renseigner un nom valide.');
 }
 
-// Si erreurs
-if (!empty($errors)) {
-    echo implode("<br>", $errors);
-    exit;
+// Validation de l'adresse e-mail
+if (
+    strlen($email) > 254 ||
+    preg_match('/[\r\n]/', $email) ||
+    !filter_var($email, FILTER_VALIDATE_EMAIL)
+) {
+    respond(422, 'Veuillez renseigner une adresse e-mail valide.');
 }
 
-// Configuration email
-$to = "contact@boulangerie-saint-michel.fr";
-$subject = "Nouveau message depuis le site";
-$headers = "From: $email\r\n";
+// Validation du message
+if ($message === '' || mb_strlen($message) > 3000) {
+    respond(422, 'Veuillez renseigner un message valide.');
+}
 
-$body = "Nom : $name\n";
-$body .= "Email : $email\n\n";
-$body .= "Message :\n$message";
+// Configuration de la messagerie
+$to = 'contact@boulangerie-saint-michel.fr';
+$from = 'contact@boulangerie-saint-michel.fr';
+$subject = 'Nouveau message depuis le site';
 
-// Envoi du mail
-if (mail($to, $subject, $body, $headers)) {
-    echo "Message envoyé avec succès.";
-} else {
-    echo "Erreur lors de l'envoi.";
+// En-têtes du message
+$headers = [
+    'From' => $from,
+    'Reply-To' => $email,
+    'MIME-Version' => '1.0',
+    'Content-Type' => 'text/plain; charset=UTF-8'
+];
+
+// Contenu du message
+$body = "Nouveau message depuis le site Saint-Michel\n\n";
+$body .= "Nom : {$name}\n";
+$body .= "Email : {$email}\n\n";
+$body .= "Message :\n{$message}\n";
+
+// Envoi du message
+try {
+    if (!mail($to, $subject, $body, $headers)) {
+        error_log('Saint-Michel : échec de la fonction mail().');
+
+        respond(
+            500,
+            'Impossible d’envoyer votre message actuellement.'
+        );
+    }
+
+    respond(
+        200,
+        'Merci pour votre message. Nous vous répondrons prochainement.'
+    );
+
+} catch (Throwable $exception) {
+    error_log('Saint-Michel : ' . $exception->getMessage());
+
+    respond(
+        500,
+        'Une erreur est survenue. Veuillez réessayer ultérieurement.'
+    );
 }
