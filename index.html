@@ -47,6 +47,7 @@
     <link rel="stylesheet" href="css/sections.css">
     <link rel="stylesheet" href="css/lightbox.css">
     <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
 
 </head>
 
@@ -978,54 +979,158 @@
 
     </main>
 
-    <!-- Pied de page-->
-    <footer class="site-footer">
+   <!-- Pied de page -->
+   <footer class="site-footer">
         <div class="container">
+
             <div class="footer-grid">
 
-                <!-- Colonne 1 -->
-                <div class="footer-col">
-                    <h3>Boulangerie Saint-Michel</h3>
-                    <p>
-                        Boulangerie artisanale proposant pains, viennoiseries et pâtisseries
-                        faits maison chaque jour.
+                <!-- Identité de la maison -->
+                <div class="footer-brand">
+
+                    <a href="#" class="footer-logo"
+                    aria-label="Boulangerie Saint-Michel - Accueil">
+
+                        <img
+                            src="assets/images/branding/logo-primary-inverted.svg"
+                            alt="Boulangerie Saint-Michel"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </a>
+
+                    <p class="footer-brand-description">
+                        Le goût des choses simples,
+                        le plaisir du savoir-faire artisanal.
                     </p>
+
                 </div>
 
-                <!-- Colonne 2 -->
-                <div class="footer-col">
-                    <h4>Navigation</h4>
-                    <ul>
-                        <li><a href="#about">À propos</a></li>
-                        <li><a href="#products">Produits</a></li>
+                <!-- Navigation -->
+                <nav class="footer-column" aria-label="Navigation de pied de page">
+
+                    <h2 class="footer-title">Explorer</h2>
+
+                    <ul class="footer-links">
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#about">Notre maison</a></li>
+                        <li><a href="#products">Nos créations</a></li>
                         <li><a href="#gallery">Galerie</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
+
+                </nav>
+
+                <!-- Coordonnées -->
+                <div class="footer-column">
+
+                    <h2 class="footer-title">Nous trouver</h2>
+
+                    <address class="footer-address">
+                        <p>
+                            12 rue Saint-Michel<br>
+                            66000 Perpignan
+                        </p>
+
+                        <a href="tel:+33400000000">
+                            04 00 00 00 00
+                        </a>
+
+                        <a href="mailto:contact@boulangerie-saint-michel.fr">
+                            contact@boulangerie-saint-michel.fr
+                        </a>
+                    </address>
+
+                    <a href="#contact" class="footer-contact-link">
+                        Nous contacter
+
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </a>
+
                 </div>
 
-                <!-- Colonne 3 -->
-                <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>12 rue Saint-Michel</p>
-                    <p>66000 Perpignan</p>
-                    <p>04 00 00 00 00</p>
-                    <p>contact@boulangerie-saint-michel.fr</p>
+                <!-- Horaires -->
+                <div class="footer-column">
+
+                    <h2 class="footer-title">Nos horaires</h2>
+
+                    <div class="footer-hours">
+                        <p>Mardi au dimanche</p>
+                        <p class="footer-hours-time">6h30 — 19h30</p>
+                        <p class="footer-hours-closed">Lundi : fermé</p>
+                    </div>
+
                 </div>
+
             </div>
 
             <!-- Bas du footer -->
             <div class="footer-bottom">
-                
-                <p>&copy; 2026 Boulangerie Saint-Michel. Tous droits réservés.</p>
 
-                <!-- Signature -->
-                <div class="footer-signature">
-                    <span>Site réalisé par</span>
-                    <img src="assets/images/logo-ol.webp" alt="OL Creative Studio">
+                <div class="footer-copyright">
+                    <p>
+                        &copy; 2026 Boulangerie Saint-Michel.
+                        Tous droits réservés.
+                    </p>
                 </div>
 
+                <!-- Signature OL Creative Studio -->
+                <a
+                    href="https://olcreativestudio.fr"
+                    class="footer-credit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span>Design &amp; développement</span>
+
+                    <img
+                        src="assets/images/logo-ol.webp"
+                        alt="OL Creative Studio"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                </a>
+
+                <!-- Retour en haut -->
+                <a
+                    href="#"
+                    class="footer-back-top"
+                    aria-label="Retour en haut de page"
+                >
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M12 19V5"/>
+                        <path d="m5 12 7-7 7 7"/>
+                    </svg>
+                </a>
+
             </div>
-            
+
         </div>
     </footer>
 

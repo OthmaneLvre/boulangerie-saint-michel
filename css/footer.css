@@ -1,0 +1,359 @@
+/* =========================================
+   BOULANGERIE SAINT-MICHEL
+   Footer
+   OL Creative Studio
+   ========================================= */
+
+.site-footer {
+    padding: clamp(4rem, 7vw, 6rem) 0 2rem;
+    background-color: var(--color-brand-brown);
+    color: var(--color-brand-cream);
+}
+
+/* =========================================
+   Structure
+   ========================================= */
+
+.footer-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 1.3fr)
+        minmax(0, 0.75fr)
+        minmax(0, 1.25fr)
+        minmax(0, 0.8fr);
+
+    align-items: start;
+    gap: clamp(1.5rem, 3vw, 3rem);
+    margin-bottom: clamp(3rem, 6vw, 5rem);
+    text-align: left;
+}
+
+.footer-grid > * {
+    min-width: 0;
+}
+
+/* =========================================
+   Identité visuelle
+   ========================================= */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    display: inline-block;
+    width: 100%;
+    max-width: 230px;
+    margin-bottom: 1.75rem;
+}
+
+.footer-logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.footer-brand-description {
+    max-width: 250px;
+    margin: 0;
+    color: rgba(246, 242, 231, 0.8);
+    font-size: 0.875rem;
+    line-height: 1.9;
+}
+
+/* =========================================
+   Colonnes
+   ========================================= */
+
+.footer-column {
+    padding-top: 0.5rem;
+}
+
+.footer-title {
+    margin: 0 0 1.5rem;
+    color: var(--color-brand-cream);
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: var(--font-weight-medium);
+    line-height: 1.2;
+}
+
+.footer-title::after {
+    display: block;
+    width: 28px;
+    height: 1px;
+    margin-top: 1rem;
+    background-color: var(--color-brand-gold);
+    content: "";
+}
+
+.footer-column p,
+.footer-column a {
+    color: rgba(246, 242, 231, 0.8);
+    font-size: 0.875rem;
+    line-height: 1.8;
+}
+
+.footer-column a {
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.footer-column a:hover {
+    color: var(--color-white);
+}
+
+/* =========================================
+   Navigation
+   ========================================= */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-links a {
+    display: inline-block;
+    transition:
+        color var(--transition-fast),
+        transform var(--transition-fast);
+}
+
+.footer-links a:hover {
+    transform: translateX(4px);
+}
+
+/* =========================================
+   Coordonnées
+   ========================================= */
+
+.footer-address {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-style: normal;
+}
+
+.footer-address p {
+    margin: 0 0 0.5rem;
+}
+
+.footer-address a {
+    overflow-wrap: anywhere;
+}
+
+.footer-column .footer-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--color-brand-gold);
+    color: var(--color-brand-cream);
+    font-weight: var(--font-weight-medium);
+}
+
+.footer-contact-link svg {
+    flex-shrink: 0;
+    transition: transform var(--transition-fast);
+}
+
+.footer-contact-link:hover svg {
+    transform: translate(2px, -2px);
+}
+
+/* =========================================
+   Horaires
+   ========================================= */
+
+.footer-hours p {
+    margin: 0;
+}
+
+.footer-hours .footer-hours-time {
+    margin-top: 0.25rem;
+    color: var(--color-brand-cream);
+    font-weight: var(--font-weight-semibold);
+}
+
+.footer-hours .footer-hours-closed {
+    margin-top: 1rem;
+    color: rgba(246, 242, 231, 0.65);
+}
+
+/* =========================================
+   Bas du footer
+   ========================================= */
+
+.footer-bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(246, 242, 231, 0.18);
+}
+
+.footer-copyright p {
+    margin: 0;
+    color: rgba(246, 242, 231, 0.7);
+    font-size: 0.75rem;
+    line-height: 1.8;
+}
+
+/* =========================================
+   Signature OL Creative Studio
+   ========================================= */
+
+.footer-credit {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.footer-credit span {
+    color: rgba(246, 242, 231, 0.7);
+    font-size: 0.625rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.footer-credit img {
+    display: block;
+    width: auto;
+    max-width: 145px;
+    height: 28px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transition: opacity var(--transition-fast);
+}
+
+.footer-credit:hover img {
+    opacity: 0.75;
+}
+
+/* =========================================
+   Retour en haut
+   ========================================= */
+
+.footer-back-top {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(246, 242, 231, 0.3);
+    color: var(--color-brand-cream);
+    transition:
+        background-color var(--transition),
+        color var(--transition),
+        border-color var(--transition);
+}
+
+.footer-back-top:hover {
+    border-color: var(--color-brand-cream);
+    background-color: var(--color-brand-cream);
+    color: var(--color-brand-brown);
+}
+
+/* =========================================
+   Accessibilité
+   ========================================= */
+
+.site-footer a:focus-visible {
+    outline: 2px solid var(--color-brand-cream);
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-footer a,
+    .site-footer img,
+    .site-footer svg {
+        transition: none;
+    }
+
+    .footer-links a:hover,
+    .footer-contact-link:hover svg {
+        transform: none;
+    }
+}
+
+/* =========================================
+   Responsive - Tablette
+   ========================================= */
+
+@media (max-width: 1024px) {
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3rem;
+    }
+
+}
+
+/* =========================================
+   Responsive - Mobile
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    .site-footer {
+        padding-top: 3.5rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 1.25rem;
+        row-gap: 2.5rem;
+        margin-bottom: 3rem;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        align-items: center;
+        text-align: center;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid rgba(246, 242, 231, 0.15);
+    }
+
+    .footer-logo {
+        max-width: 210px;
+        margin-bottom: 1.25rem;
+    }
+
+    .footer-column {
+        padding-top: 0;
+    }
+
+    .footer-column:nth-child(3) {
+        grid-column: 1 / -1;
+        grid-row: 3;
+    }
+
+    .footer-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.25rem;
+    }
+
+    .footer-bottom {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 1.5rem;
+    }
+
+    .footer-copyright {
+        grid-column: 1 / -1;
+    }
+
+    .footer-credit {
+        align-items: flex-start;
+    }
+
+}
