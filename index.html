@@ -44,6 +44,7 @@
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/sections.css">
 
 </head>
 
@@ -260,26 +261,134 @@
             </div>
         </section>
 
-        <!-- Section à propos -->
-        <section id="about" class="about">
+        <!-- =========================================
+            NOTRE MAISON
+            ========================================= -->
+
+        <section id="about" class="about" aria-labelledby="about-title">
+
             <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">Notre savoir-faire</p>
-                    <h2>Une boulangerie artisanale au coeur du quotidien</h2>
+
+                <div class="about-layout">
+
+                    <!-- Composition photographique -->
+                    <div class="about-visual">
+
+                        <figure class="about-figure">
+
+                            <div class="about-image-wrapper">
+
+                                <img
+                                    src="assets/images/optimized/notre-maison.webp"
+                                    alt="Présentation de pains et viennoiseries sur des étagères en bois"
+                                    class="about-image"
+                                    width="1400"
+                                    height="934"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                            </div>
+
+                            <div class="about-emblem" aria-hidden="true">
+
+                                <img
+                                    src="assets/images/branding/logo-emblem.svg"
+                                    alt=""
+                                    width="128"
+                                    height="128"
+                                    loading="lazy"
+                                >
+
+                            </div>
+
+                            <figcaption class="about-caption">
+                                Le savoir-faire au quotidien.
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <!-- Présentation de la maison -->
+                    <div class="about-content">
+
+                        <p class="section-subtitle">
+                            Notre maison
+                        </p>
+
+                        <h2 id="about-title" class="about-title">
+                            Bien plus qu'une boulangerie,
+                            <em>une passion.</em>
+                        </h2>
+
+                        <div class="about-description">
+
+                            <p>
+                                À la Boulangerie Saint-Michel, nous mettons
+                                à l'honneur la tradition artisanale à travers
+                                nos pains, viennoiseries et pâtisseries.
+                            </p>
+
+                            <p>
+                                Le respect des matières premières, l'amour
+                                du travail bien fait et un accueil chaleureux
+                                sont au cœur de notre savoir-faire.
+                            </p>
+
+                        </div>
+
+                        <!-- Valeurs artisanales -->
+                        <ul class="about-values">
+
+                            <li class="about-value">
+                                <span class="about-value-number"
+                                    aria-hidden="true">01</span>
+                                <span>L'exigence artisanale</span>
+                            </li>
+
+                            <li class="about-value">
+                                <span class="about-value-number"
+                                    aria-hidden="true">02</span>
+                                <span>La passion du métier</span>
+                            </li>
+
+                            <li class="about-value">
+                                <span class="about-value-number"
+                                    aria-hidden="true">03</span>
+                                <span>Le plaisir de partager</span>
+                            </li>
+
+                        </ul>
+
+                        <a href="#products" class="about-link">
+
+                            Découvrir nos créations
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+                            </svg>
+
+                        </a>
+
+                    </div>
+
                 </div>
 
-                <p>
-                    Depuis plusieurs années, la Boulangerie Saint-Michel met à l'honneur
-                    la tradition artisanale à travers une sélection de pains, viennoiseries
-                    et pâtisseries réalisés sur place.
-                </p>
-
-                <p>
-                    Nous privilégions la qualité des matières premières, la régulatité du
-                    travail bien fait et l'accueil chaleureux pour proposer une expérience 
-                    simple, authentique et conviviale.
-                </p>
             </div>
+
         </section>
 
         <!-- Section produits -->
