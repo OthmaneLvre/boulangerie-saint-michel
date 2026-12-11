@@ -1,0 +1,918 @@
+/* =========================================
+   BOULANGERIE SAINT-MICHEL
+   Content sections
+   OL Creative Studio
+   ========================================= */
+
+
+/* =========================================
+   01. Notre maison
+   ========================================= */
+
+.about {
+    position: relative;
+
+    padding-block: clamp(4rem, 8vw, 8rem);
+
+    background-color: var(--color-brand-ivory);
+}
+
+.about-layout {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: clamp(3rem, 7vw, 8rem);
+}
+
+
+/* =========================================
+   02. Composition photographique
+   ========================================= */
+
+.about-visual {
+    position: relative;
+    min-width: 0;
+}
+
+.about-figure {
+    position: relative;
+    margin: 0;
+    padding-left: 16px;
+}
+
+.about-image-wrapper {
+    position: relative;
+
+    aspect-ratio: 4 / 5;
+
+    background-color: var(--color-brand-brown);
+}
+
+.about-image-wrapper::before {
+    content: "";
+
+    position: absolute;
+    inset: 16px 16px -16px -16px;
+
+    border: 1px solid var(--color-accent);
+    pointer-events: none;
+}
+
+.about-image {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================================
+   03. Emblème de la maison
+   ========================================= */
+
+.about-emblem {
+    position: absolute;
+    top: -32px;
+    right: -24px;
+
+    display: grid;
+    place-items: center;
+
+    width: 144px;
+    aspect-ratio: 1;
+
+    padding: 12px;
+
+    background-color: var(--color-brand-cream);
+
+    border: 1px solid var(--color-accent);
+    border-radius: 50%;
+}
+
+.about-emblem img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* =========================================
+   04. Légende photographique
+   ========================================= */
+
+.about-caption {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+    margin-top: 2rem;
+
+    color: var(--color-text-light);
+
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.about-caption::before {
+    content: "";
+
+    flex-shrink: 0;
+
+    width: 32px;
+    height: 1px;
+
+    background-color: var(--color-accent);
+}
+
+
+/* =========================================
+   05. Contenu éditorial
+   ========================================= */
+
+.about-content {
+    min-width: 0;
+}
+
+.about-content .section-subtitle {
+    margin-bottom: 1.25rem;
+}
+
+.about-title {
+    margin: 0;
+
+    color: var(--color-brand-brown);
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.75rem, 4vw, 4.25rem);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+}
+
+.about-title em {
+    display: block;
+
+    margin-top: 0.1em;
+
+    font-weight: 500;
+    font-style: italic;
+}
+
+.about-description {
+    max-width: 540px;
+    margin-top: 1.75rem;
+}
+
+.about-description p {
+    margin: 0;
+
+    color: var(--color-text-light);
+
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+.about-description p + p {
+    margin-top: 1rem;
+}
+
+
+/* =========================================
+   06. Valeurs artisanales
+   ========================================= */
+
+.about-values {
+    display: flex;
+    flex-direction: column;
+
+    margin: 2rem 0 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.about-value {
+    display: flex;
+    align-items: center;
+
+    gap: 1.25rem;
+    padding-block: 1rem;
+
+    border-top: 1px solid var(--color-border);
+
+    color: var(--color-brand-brown);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.about-value:last-child {
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about-value-number {
+    color: var(--color-text-light);
+
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+}
+
+
+/* =========================================
+   07. Lien éditorial
+   ========================================= */
+
+.about-link {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 12px;
+    margin-top: 2rem;
+    padding-bottom: 6px;
+
+    color: var(--color-brand-brown);
+
+    border-bottom: 1px solid var(--color-accent);
+
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.about-link svg {
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+@media (hover: hover) {
+
+    .about-link:hover svg {
+        transform: translateX(4px);
+    }
+
+}
+
+
+/* =========================================
+   08. Responsive tablette
+   ========================================= */
+
+@media (max-width: 1100px) {
+
+    .about-layout {
+        gap: 3rem;
+    }
+
+    .about-emblem {
+        width: 112px;
+        top: -24px;
+        right: -16px;
+    }
+
+    .about-title {
+        font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+    }
+
+}
+
+
+/* =========================================
+   09. Responsive mobile
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .about {
+        padding-block: 3.5rem;
+    }
+
+    .about-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 3rem;
+    }
+
+    .about-content {
+        grid-row: 1;
+    }
+
+    .about-visual {
+        grid-row: 2;
+    }
+
+    .about-title {
+        font-size: clamp(2.5rem, 9vw, 3.5rem);
+    }
+
+    .about-description {
+        margin-top: 1.25rem;
+    }
+
+    .about-description p {
+        line-height: 1.75;
+    }
+
+    .about-values {
+        margin-top: 1.5rem;
+    }
+
+    .about-link {
+        margin-top: 1.5rem;
+    }
+
+    .about-figure {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .about-image-wrapper {
+        aspect-ratio: 4 / 3;
+    }
+
+    .about-image-wrapper::before {
+        inset: 10px 10px -10px -10px;
+    }
+
+    .about-emblem {
+        top: -20px;
+        right: 0;
+
+        width: 96px;
+        padding: 8px;
+    }
+
+    .about-caption {
+        margin-top: 1.5rem;
+    }
+
+}
+
+
+/* =========================================
+   10. Accessibilité
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-link svg {
+        transition: none;
+    }
+
+}
+
+/* =========================================
+   NOS CRÉATIONS
+   ========================================= */
+
+.products {
+    position: relative;
+
+    padding-block: var(--section-padding);
+
+    background-color: var(--color-brand-cream);
+}
+
+
+/* =========================================
+   En-tête éditorial
+   ========================================= */
+
+.products-heading {
+    gap: var(--space-md);
+
+    max-width: 760px;
+    margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.products-title {
+    margin: 0;
+
+    color: var(--color-brand-brown);
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.75rem, 4.5vw, 4.5rem);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+}
+
+.products-title em {
+    display: block;
+
+    margin-top: 0.1em;
+
+    font-weight: var(--font-weight-medium);
+    font-style: italic;
+}
+
+.products-heading .section-description {
+    max-width: 540px;
+
+    color: var(--color-text-light);
+}
+
+
+/* =========================================
+   Grille des créations
+   ========================================= */
+
+.products-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    align-items: start;
+    gap: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.product-card {
+    min-width: 0;
+
+    background-color: transparent;
+}
+
+
+/* =========================================
+   Composition photographique
+   ========================================= */
+
+.product-image-wrapper {
+    position: relative;
+
+    aspect-ratio: 4 / 5;
+
+    overflow: hidden;
+
+    background-color: var(--color-border);
+}
+
+.product-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform var(--transition-slow);
+}
+
+
+/* =========================================
+   Contenu éditorial
+   ========================================= */
+
+.product-content {
+    padding-top: var(--space-md);
+}
+
+.product-number {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+    margin-bottom: 0.75rem;
+
+    color: var(--color-text-light);
+
+    font-family: var(--font-main);
+    font-size: 0.75rem;
+    font-weight: var(--font-weight-medium);
+    letter-spacing: 0.08em;
+}
+
+.product-number::after {
+    content: "";
+
+    width: 32px;
+    height: 1px;
+
+    background-color: var(--color-accent);
+}
+
+.product-content h3 {
+    margin: 0;
+
+    color: var(--color-brand-brown);
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.65rem, 2.2vw, 2.1rem);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.15;
+}
+
+.product-content p {
+    margin: 0.75rem 0 0;
+
+    color: var(--color-text-light);
+
+    font-size: 0.875rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   Interactions
+   ========================================= */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .product-card:hover .product-image {
+        transform: scale(1.045);
+    }
+
+}
+
+
+/* =========================================
+   Responsive tablette
+   ========================================= */
+
+@media (max-width: 992px) {
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 3rem 1.5rem;
+    }
+
+}
+
+
+/* =========================================
+   Responsive mobile
+   ========================================= */
+
+@media (max-width: 576px) {
+
+    .products {
+        padding-block: 3.5rem;
+    }
+
+    .products-heading {
+        gap: var(--space-sm);
+        margin-bottom: 2rem;
+    }
+
+    .products-title {
+        font-size: clamp(2.5rem, 9vw, 3.5rem);
+    }
+
+    .products-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 2.5rem;
+    }
+
+    .product-content {
+        padding-top: 1.25rem;
+    }
+
+    .product-content h3 {
+        font-size: 2rem;
+    }
+
+    .product-content p {
+        font-size: 0.95rem;
+        line-height: 1.75;
+    }
+
+}
+
+
+/* =========================================
+   Accessibilité
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .product-image {
+        transition: none;
+    }
+
+    .product-card:hover .product-image {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================
+   GALERIE
+   ========================================= */
+
+.gallery {
+    position: relative;
+
+    padding-block: var(--section-padding);
+
+    background-color: var(--color-brand-ivory);
+}
+
+
+/* =========================================
+   En-tête éditorial
+   ========================================= */
+
+.gallery-heading {
+    align-items: flex-start;
+
+    max-width: 850px;
+    margin: 0 0 clamp(2.5rem, 5vw, 4rem);
+
+    text-align: left;
+}
+
+.gallery-title {
+    margin: 0;
+
+    color: var(--color-brand-brown);
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.75rem, 4.5vw, 4.5rem);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+}
+
+.gallery-title em {
+    display: block;
+
+    margin-top: 0.1em;
+
+    font-weight: var(--font-weight-medium);
+    font-style: italic;
+}
+
+.gallery-heading .section-description {
+    max-width: 540px;
+
+    color: var(--color-text-light);
+}
+
+
+/* =========================================
+   Mosaïque photographique
+   ========================================= */
+
+.gallery-mosaic {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, clamp(180px, 20vw, 280px));
+
+    gap: clamp(0.75rem, 1.5vw, 1.25rem);
+}
+
+.gallery-tile {
+    position: relative;
+
+    display: block;
+
+    min-width: 0;
+    min-height: 0;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+
+    border: 0;
+    border-radius: 0;
+
+    background-color: var(--color-brand-brown);
+
+    font-family: inherit;
+    text-align: left;
+
+    cursor: zoom-in;
+}
+
+.gallery-tile--featured {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-tile--wide {
+    grid-column: span 2;
+}
+
+.gallery-tile img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform var(--transition-slow);
+}
+
+
+/* =========================================
+   Légendes et interactions
+   ========================================= */
+
+.gallery-tile-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 0.75rem;
+    padding: clamp(0.75rem, 2vw, 1.5rem);
+
+    background: linear-gradient(
+        to top,
+        rgba(36, 26, 20, 0.8),
+        transparent 65%
+    );
+
+    color: var(--color-white);
+
+    pointer-events: none;
+}
+
+.gallery-tile-caption {
+    font-family: var(--font-heading);
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.2;
+}
+
+.gallery-tile-icon {
+    position: relative;
+
+    flex-shrink: 0;
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    border-radius: 50%;
+
+    transition:
+        background-color var(--transition),
+        color var(--transition);
+}
+
+.gallery-tile-icon::before,
+.gallery-tile-icon::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 14px;
+    height: 1px;
+
+    background-color: currentColor;
+
+    transform: translate(-50%, -50%);
+}
+
+.gallery-tile-icon::after {
+    transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.gallery-tile:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+    .gallery-tile:hover img {
+        transform: scale(1.045);
+    }
+
+    .gallery-tile:hover .gallery-tile-icon {
+        background-color: var(--color-brand-cream);
+        color: var(--color-brand-brown);
+    }
+
+}
+
+.gallery-note {
+    margin: 1.25rem 0 0;
+
+    color: var(--color-text-light);
+
+    font-size: 0.8rem;
+    font-style: italic;
+    text-align: right;
+}
+
+
+/* =========================================
+   Responsive tablette
+   ========================================= */
+
+@media (max-width: 992px) {
+
+    .gallery-mosaic {
+        grid-template-rows: repeat(2, 200px);
+    }
+
+    .gallery-tile-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+
+/* =========================================
+   Responsive mobile
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .gallery {
+        padding-block: 3.5rem;
+    }
+
+    .gallery-heading {
+        margin-bottom: 2rem;
+    }
+
+    .gallery-title {
+        font-size: clamp(2.5rem, 9vw, 3.5rem);
+    }
+
+    .gallery-mosaic {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: none;
+        grid-auto-rows: auto;
+
+        gap: 0.75rem;
+    }
+
+    .gallery-tile {
+        aspect-ratio: 4 / 5;
+    }
+
+    .gallery-tile--featured {
+        grid-column: 1 / -1;
+        grid-row: auto;
+
+        aspect-ratio: 1;
+    }
+
+    .gallery-tile--wide {
+        grid-column: 1 / -1;
+
+        aspect-ratio: 16 / 9;
+    }
+
+    .gallery-tile-caption {
+        font-size: 1.25rem;
+    }
+
+    .gallery-tile-icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .gallery-tile-icon::before,
+    .gallery-tile-icon::after {
+        width: 10px;
+    }
+
+    .gallery-note {
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   Accessibilité
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-tile img,
+    .gallery-tile-icon {
+        transition: none;
+    }
+
+    .gallery-tile:hover img {
+        transform: none;
+    }
+
+}
