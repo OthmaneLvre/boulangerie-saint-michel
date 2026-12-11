@@ -14,275 +14,1129 @@
         content="Découvrez la Boulangerie Saint-Michel, une boulangerie artisanale proposant pains, viennoiseries, pâtisseries et spécialités maison."
     >
 
-    <!-- Feuille de style principale -->
-    <link rel="stylesheet" href="css/style.css">
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml"
+        href="assets/images/branding/favicon.svg">
+
+    <link rel="icon" type="image/png" sizes="32x32"
+        href="assets/images/branding/favicon-32.png">
+
+    <link rel="apple-touch-icon" sizes="180x180"
+        href="assets/images/branding/favicon-180.png">
+
+    <meta name="theme-color" content="#F6F2E7">
+
+    <!-- Typographies -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Design system -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+
+    <!-- Layout -->
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">
+
+    <!-- Sections -->
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
+
 </head>
+
 <body>
     <!-- En-tête principal du site -->
-    <header class="site-header">
-        <div class="container">
-            <nav class="navbar" aria-label="Navigation principale">
-                <a href="#hero" class="logo">
-                    <span class="logo-mark">BSM</span>
-                    <span class="logo-text">Boulangerie Saint-Michel</span>
-                </a>
+        <!-- Lien d'accessibilité -->
+        <a href="#main-content" class="skip-link">
+            Aller au contenu principal
+        </a>
 
-                <ul class="nav-list">
-                    <li><a href="#about">À propos</a></li>
-                    <li><a href="#products">Produits</a></li>
-                    <li><a href="#gallery">Galerie</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
+        <!-- Header -->
+        <header class="site-header" id="site-header">
+            <div class="container">
 
-                <a href="#contact" class="nav-cta">Commander / Contacter</a>
-            </nav>
-        </div>
-    </header>
+                <nav class="navbar" aria-label="Navigation principale">
+
+                    <!-- Identité visuelle -->
+                    <a href="#hero" class="logo"
+                    aria-label="Boulangerie Saint-Michel - Accueil">
+
+                        <img
+                            src="assets/images/branding/logo-primary.svg"
+                            alt="Boulangerie Saint-Michel"
+                            class="logo-image"
+                            fetchpriority="high"
+                        >
+
+                    </a>
+
+                    <!-- Menu mobile -->
+                    <button
+                        type="button"
+                        class="nav-toggle"
+                        aria-label="Ouvrir le menu"
+                        aria-expanded="false"
+                        aria-controls="primary-navigation"
+                        hidden
+                    >
+                        <span class="nav-toggle-line"></span>
+                        <span class="nav-toggle-line"></span>
+                        <span class="nav-toggle-line"></span>
+                    </button>
+
+                    <!-- Navigation -->
+                    <div class="nav-menu" id="primary-navigation">
+
+                        <ul class="nav-list">
+                            <li>
+                                <a href="#hero" class="nav-link">Accueil</a>
+                            </li>
+                            <li>
+                                <a href="#about" class="nav-link">Notre maison</a>
+                            </li>
+                            <li>
+                                <a href="#products" class="nav-link">Nos créations</a>
+                            </li>
+                            <li>
+                                <a href="#gallery" class="nav-link">Galerie</a>
+                            </li>
+                        </ul>
+
+                        <a href="#contact" class="btn btn-primary nav-cta">
+                            Nous contacter
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+                            </svg>
+                        </a>
+
+                    </div>
+
+                </nav>
+
+            </div>
+        </header>
 
     <!-- Contenu principal -->
-    <main>
-        <!-- Section hero -->
-        <section id="hero" class="hero">
+    <main id="main-content" tabindex="-1"></main>
+        <!-- =========================================
+            HERO
+            ========================================= -->
+
+        <section id="hero" class="hero" aria-labelledby="hero-title">
             <div class="container">
+
                 <div class="hero-layout">
+
+                    <!-- Contenu éditorial -->
                     <div class="hero-content">
-                        <p class="hero-subtitle">Boulangerie artisanale locale</p>
-                        <h1>Pains, viennoiseries et douceurs préparés avec passion</h1>
-                        <p class="hero-text">
-                            Chaque jour, nous fabriquons des produits artisanaux à partir d'ingrédients
-                            sélectionnés avec soin pour offrir un authenticité, gourmandise et qualité.
+
+                        <p class="section-subtitle">
+                            Boulangerie artisanale
                         </p>
 
+                        <h1 id="hero-title" class="hero-title">
+                            Le goût des choses
+                            <em>bien faites.</em>
+                        </h1>
+
+                        <p class="hero-text">
+                            Des pains façonnés avec soin, des viennoiseries
+                            gourmandes et la passion de l'artisanat,
+                            chaque jour.
+                        </p>
+
+                        <!-- Appels à l'action -->
                         <div class="hero-actions">
-                            <a href="#products" class="btn btn-primary">Découvrir nos produits</a>
-                            <a href="#contact" class="btn btn-secondary">Nous contacter</a>
+
+                            <a href="#products" class="btn btn-primary">
+                                Découvrir nos créations
+
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="18"
+                                    height="18"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M5 12h14"/>
+                                    <path d="m12 5 7 7-7 7"/>
+                                </svg>
+                            </a>
+
+                            <a href="#about" class="btn btn-secondary">
+                                Notre maison
+                            </a>
+
                         </div>
 
-                        <ul class="hero-highlights">
-                            <li>Fabrication artisanale</li>
-                            <li>Produits frais chaque jour</li>
-                            <li>Accueil chaleureux</li>
-                        </ul>
+                        <!-- Signature éditoriale -->
+                        <div class="hero-signature">
+
+                            <img
+                                src="assets/images/branding/logo-monogram-dark.svg"
+                                alt=""
+                                width="44"
+                                height="44"
+                                aria-hidden="true"
+                            >
+
+                            <div class="hero-signature-text">
+                                <span>Tradition &amp; passion</span>
+                                <p>Le savoir-faire au quotidien.</p>
+                            </div>
+
+                        </div>
+
                     </div>
 
+                    <!-- Composition photographique -->
                     <div class="hero-visual">
-                        <div class="hero-card hero-card-main">
-                            <span class="hero-card-label">Spécialité maison</span>
-                            <h2>Pain de campagne & viennoiseries pur beurre</h2>
+
+                        <figure class="hero-figure">
+
+                            <div class="hero-image-wrapper">
+
+                                <picture>
+
+                                    <source
+                                        media="(max-width: 768px)"
+                                        srcset="assets/images/optimized/hero-viennoiseries-mobile.webp"
+                                        type="image/webp"
+                                    >
+
+                                    <img
+                                        src="assets/images/optimized/hero-viennoiseries.webp"
+                                        alt="Assortiment de viennoiseries dorées et feuilletées"
+                                        class="hero-image"
+                                        width="1000"
+                                        height="1779"
+                                        fetchpriority="high"
+                                        loading="eager"
+                                    >
+
+                                </picture>
+
+                            </div>
+
+                            <figcaption class="hero-caption">
+
+                                <span class="hero-caption-label">
+                                    La passion
+                                </span>
+
+                                <span class="hero-caption-title">
+                                    du fait maison.
+                                </span>
+
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =========================================
+            NOTRE MAISON
+            ========================================= -->
+
+        <section id="about" class="about" aria-labelledby="about-title">
+
+            <div class="container">
+
+                <div class="about-layout">
+
+                    <!-- Composition photographique -->
+                    <div class="about-visual">
+
+                        <figure class="about-figure">
+
+                            <div class="about-image-wrapper">
+
+                                <img
+                                    src="assets/images/optimized/notre-maison.webp"
+                                    alt="Présentation de pains et viennoiseries sur des étagères en bois"
+                                    class="about-image"
+                                    width="1400"
+                                    height="934"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+
+                            </div>
+
+                            <div class="about-emblem" aria-hidden="true">
+
+                                <img
+                                    src="assets/images/branding/logo-emblem.svg"
+                                    alt=""
+                                    width="128"
+                                    height="128"
+                                    loading="lazy"
+                                >
+
+                            </div>
+
+                            <figcaption class="about-caption">
+                                Le savoir-faire au quotidien.
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <!-- Présentation de la maison -->
+                    <div class="about-content">
+
+                        <p class="section-subtitle">
+                            Notre maison
+                        </p>
+
+                        <h2 id="about-title" class="about-title">
+                            Bien plus qu'une boulangerie,
+                            <em>une passion.</em>
+                        </h2>
+
+                        <div class="about-description">
+
                             <p>
-                                Une sélection préparée chaque matin pour offrir fraîcheur,
-                                authenticité et gourmandise à chaque visite.
+                                À la Boulangerie Saint-Michel, nous mettons
+                                à l'honneur la tradition artisanale à travers
+                                nos pains, viennoiseries et pâtisseries.
                             </p>
+
+                            <p>
+                                Le respect des matières premières, l'amour
+                                du travail bien fait et un accueil chaleureux
+                                sont au cœur de notre savoir-faire.
+                            </p>
+
                         </div>
 
-                        <div class="hero-badge hero-badge-top">Artisanal</div>
-                        <div class="hero-badge hero-badge-bottom">Frais du jour</div>
+                        <!-- Valeurs artisanales -->
+                        <ul class="about-values">
+
+                            <li class="about-value">
+                                <span class="about-value-number"
+                                    aria-hidden="true">01</span>
+                                <span>L'exigence artisanale</span>
+                            </li>
+
+                            <li class="about-value">
+                                <span class="about-value-number"
+                                    aria-hidden="true">02</span>
+                                <span>La passion du métier</span>
+                            </li>
+
+                            <li class="about-value">
+                                <span class="about-value-number"
+                                    aria-hidden="true">03</span>
+                                <span>Le plaisir de partager</span>
+                            </li>
+
+                        </ul>
+
+                        <a href="#products" class="about-link">
+
+                            Découvrir nos créations
+
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="18"
+                                height="18"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <path d="M5 12h14"/>
+                                <path d="m12 5 7 7-7 7"/>
+                            </svg>
+
+                        </a>
+
                     </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Section à propos -->
-        <section id="about" class="about">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">Notre savoir-faire</p>
-                    <h2>Une boulangerie artisanale au coeur du quotidien</h2>
                 </div>
 
-                <p>
-                    Depuis plusieurs années, la Boulangerie Saint-Michel met à l'honneur
-                    la tradition artisanale à travers une sélection de pains, viennoiseries
-                    et pâtisseries réalisés sur place.
-                </p>
-
-                <p>
-                    Nous privilégions la qualité des matières premières, la régulatité du
-                    travail bien fait et l'accueil chaleureux pour proposer une expérience 
-                    simple, authentique et conviviale.
-                </p>
             </div>
+
         </section>
 
-        <!-- Section produits -->
-        <section id="products" class="products">
+        <!-- Section : Nos créations -->
+        <section id="products"
+                class="products"
+                aria-labelledby="products-title">
+
             <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">Nos spécialités</p>
-                    <h2>Des produits pensés pour tous les moments de la journée</h2>
+
+                <div class="section-heading section-heading--center products-heading">
+
+                    <p class="section-subtitle">
+                        Nos créations
+                    </p>
+
+                    <h2 id="products-title" class="products-title">
+                        Des gourmandises
+                        <em>pour chaque instant.</em>
+                    </h2>
+
+                    <p class="section-description">
+                        Du premier café du matin aux plaisirs de la journée,
+                        découvrez notre univers gourmand.
+                    </p>
+
                 </div>
 
                 <div class="products-grid">
 
+                    <!-- Pains artisanaux -->
                     <article class="product-card">
-                        <img src="assets/images/pain.jpg" alt="Pain artisanal">
+
+                        <div class="product-image-wrapper">
+                            <img
+                                class="product-image"
+                                src="assets/images/optimized/product-pain.webp"
+                                alt="Assortiment de baguettes et de pains artisanaux"
+                                width="800"
+                                height="1000"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
+
                         <div class="product-content">
+
+                            <span class="product-number" aria-hidden="true">
+                                01
+                            </span>
+
                             <h3>Pains artisanaux</h3>
-                            <p>Baguettes tradition, pains de campagne, pains spéciaux et recettes maison préparés chaque jour.</p>
-                            <span class="product-tag">Fait maison</span>
+
+                            <p>
+                                Des baguettes tradition aux pains spéciaux,
+                                retrouvez le plaisir d'un pain façonné avec soin.
+                            </p>
+
                         </div>
+
                     </article>
 
+                    <!-- Viennoiseries -->
                     <article class="product-card">
-                        <img src="assets/images/viennoiseries.jpg" alt="viennoiseries">
-                            <div class="product-content">
-                            <h3>viennoiseries</h3>
-                            <p>Croissants, pains au chocolat, brioches pur beurre.</p>
-                            <span class="product-tag">Frais du matin</span>
-                        </div>
-                    </article>
 
-                    <article class="product-card">
-                        <img src="assets/images/patisserie.jpg" alt="Pâtisserie">
+                        <div class="product-image-wrapper">
+                            <img
+                                class="product-image"
+                                src="assets/images/optimized/product-viennoiseries.webp"
+                                alt="Croissants dorés et assortiment de viennoiseries"
+                                width="800"
+                                height="1000"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
+
                         <div class="product-content">
+
+                            <span class="product-number" aria-hidden="true">
+                                02
+                            </span>
+
+                            <h3>Viennoiseries</h3>
+
+                            <p>
+                                Des créations dorées, généreuses et délicatement
+                                feuilletées pour des matins gourmands.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Pâtisseries -->
+                    <article class="product-card">
+
+                        <div class="product-image-wrapper">
+                            <img
+                                class="product-image"
+                                src="assets/images/optimized/product-patisserie.webp"
+                                alt="Éclairs au chocolat et macarons en vitrine"
+                                width="800"
+                                height="1000"
+                                loading="lazy"
+                                decoding="async">
+                        </div>
+
+                        <div class="product-content">
+
+                            <span class="product-number" aria-hidden="true">
+                                03
+                            </span>
+
                             <h3>Pâtisseries</h3>
-                            <p>Tartes, entremets et desserts gourmands pour toutes les occasions.</p>
-                            <span class="product-tag">Gourmand</span>
+
+                            <p>
+                                Des douceurs gourmandes pour accompagner
+                                les petits plaisirs et les grandes occasions.
+                            </p>
+
                         </div>
+
                     </article>
 
+                    <!-- Pause salée -->
                     <article class="product-card">
-                        <img src="assets/images/sandwich.jpg" alt="Snacking">
-                        <div class="product-content">
-                            <h3>Snacking</h3>
-                            <p>Sandwich, quiches et formules rapides de qualité.</p>
-                            <span class="product-tag">Déjeuner</span>
+
+                        <div class="product-image-wrapper">
+                            <img
+                                class="product-image"
+                                src="assets/images/optimized/product-sandwich.webp"
+                                alt="Sandwichs garnis de légumes frais et de fromage"
+                                width="800"
+                                height="1000"
+                                loading="lazy"
+                                decoding="async">
                         </div>
+
+                        <div class="product-content">
+
+                            <span class="product-number" aria-hidden="true">
+                                04
+                            </span>
+
+                            <h3>Pause salée</h3>
+
+                            <p>
+                                Des recettes généreuses et savoureuses
+                                pour une pause déjeuner pleine de gourmandise.
+                            </p>
+
+                        </div>
+
                     </article>
+
                 </div>
+
             </div>
+
         </section>
 
         <!-- Section galerie -->
-        <section id="gallery" class="gallery">
+        <section id="gallery" class="gallery" aria-labelledby="gallery-title">
             <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">L'univers de la boutique</p>
-                    <h2>Une galerie gourmandes et authentique</h2>
+
+                <div class="section-heading gallery-heading">
+                    <p class="section-subtitle">
+                        L'univers de la boutique
+                    </p>
+
+                    <h2 id="gallery-title" class="gallery-title">
+                        Un plaisir pour les yeux,
+                        <em>une invitation à la gourmandise.</em>
+                    </h2>
+
+                    <p class="section-description">
+                        Découvrez notre univers à travers quelques
+                        instants gourmands et authentiques.
+                    </p>
                 </div>
 
-                <div class="gallery-grid">
+                <div class="gallery-mosaic">
 
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery1.jpg" alt="Boulangerie">
-                    </div>
+                    <!-- Pâtisserie -->
+                    <button
+                        type="button"
+                        class="gallery-tile gallery-tile--featured"
+                        aria-label="Agrandir la photographie des pâtisseries"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-patisserie.webp"
+                            alt="Pâtisserie individuelle accompagnée d'un café"
+                            width="1400"
+                            height="1400"
+                            loading="lazy"
+                            decoding="async"
+                        >
 
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery2.jpg" alt="Pain">
-                    </div>
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Instants gourmands
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
 
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery3.jpg" alt="Viennoiseries">
-                    </div>
-                    <div class="gallery-item">
-                        <img src="assets/images/gallery4.jpg" alt="Pâtisserie">
-                    </div>
+                    <!-- Boutique -->
+                    <button
+                        type="button"
+                        class="gallery-tile gallery-tile--wide"
+                        aria-label="Agrandir la photographie de la boutique"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-boutique.webp"
+                            alt="Étagères de boulangerie garnies de pains et viennoiseries"
+                            width="1400"
+                            height="934"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Notre univers
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
+
+                    <!-- Pains -->
+                    <button
+                        type="button"
+                        class="gallery-tile"
+                        aria-label="Agrandir la photographie des baguettes"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-pains.webp"
+                            alt="Baguettes dorées disposées côte à côte"
+                            width="1050"
+                            height="1400"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Le goût du pain
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
+
+                    <!-- Viennoiseries -->
+                    <button
+                        type="button"
+                        class="gallery-tile"
+                        aria-label="Agrandir la photographie des viennoiseries"
+                        aria-haspopup="dialog"
+                    >
+                        <img
+                            src="assets/images/optimized/gallery-viennoiseries.webp"
+                            alt="Assortiment de viennoiseries aux feuilletages dorés"
+                            width="787"
+                            height="1400"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <span class="gallery-tile-overlay">
+                            <span class="gallery-tile-caption">
+                                Plaisirs feuilletés
+                            </span>
+                            <span class="gallery-tile-icon" aria-hidden="true"></span>
+                        </span>
+                    </button>
+
                 </div>
+
+                <p class="gallery-note">
+                    Sélectionnez une photographie pour l'agrandir.
+                </p>
+
             </div>
         </section>
 
+        <!-- Lightbox de la galerie -->
+        <dialog
+            id="gallery-lightbox"
+            class="gallery-lightbox"
+            aria-label="Galerie photographique"
+        >
+            <div class="lightbox-content">
+
+                <button
+                    type="button"
+                    class="lightbox-close"
+                    aria-label="Fermer la galerie"
+                >
+                    <svg width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="1.5" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6L6 18"/>
+                    </svg>
+                </button>
+
+                <button
+                    type="button"
+                    class="lightbox-nav lightbox-prev"
+                    aria-label="Photographie précédente"
+                >
+                    <svg width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="1.5" aria-hidden="true">
+                        <path d="M15 5l-7 7 7 7"/>
+                    </svg>
+                </button>
+
+                <figure class="lightbox-figure">
+
+                    <img id="lightbox-image" alt="">
+
+                    <figcaption class="lightbox-meta" aria-live="polite">
+                        <span id="lightbox-caption"></span>
+                        <span id="lightbox-counter"></span>
+                    </figcaption>
+
+                </figure>
+
+                <button
+                    type="button"
+                    class="lightbox-nav lightbox-next"
+                    aria-label="Photographie suivante"
+                >
+                    <svg width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor"
+                        stroke-width="1.5" aria-hidden="true">
+                        <path d="M9 5l7 7-7 7"/>
+                    </svg>
+                </button>
+
+            </div>
+        </dialog>
+
         <!-- Section contact -->
-         <section id="contact" class="contact">
+        <section id="contact" class="contact">
             <div class="container">
-                <div class="section-heading">
-                    <p class="section-subtitle">Informations pratiques</p>
-                    <h2>Nous rendre visite ou nous contacter</h2>
+
+                <div class="contact-heading">
+                    <p class="contact-eyebrow">
+                        Rencontrons-nous
+                    </p>
+
+                    <h2 class="contact-title">
+                        Le plaisir de vous
+                        <em>accueillir.</em>
+                    </h2>
+
+                    <p class="contact-intro">
+                        Une envie gourmande, une question ou simplement
+                        le plaisir de nous rendre visite.
+                    </p>
                 </div>
 
                 <div class="contact-content">
+
+                    <!-- Informations pratiques -->
                     <div class="contact-info">
-                        <h3>Boulangerie Saint-Michel</h3>
-                        <p>12 rue Saint-Michel, 66 0000 Perpignan</p>
-                        <p>Téléphone: 04 00 00 00 00</p>
-                        <p>Email : contact@boulangerie-saint-michel.fr</p>
-                        <p>Ouvert du mardi au dimanche : 6h30 - 19h30</p>
+
+                        <h3 class="contact-block-title">
+                            Notre maison
+                        </h3>
+
+                        <div class="contact-details">
+
+                            <div class="contact-detail">
+
+                                <svg width="24" height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor"
+                                    stroke-width="1.5"
+                                    aria-hidden="true">
+                                    <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/>
+                                    <circle cx="12" cy="10" r="2.5"/>
+                                </svg>
+
+                                <div>
+                                    <h4>Nous trouver</h4>
+
+                                    <address>
+                                        12 rue Saint-Michel<br>
+                                        66000 Perpignan
+                                    </address>
+                                </div>
+
+                            </div>
+
+                            <div class="contact-detail">
+
+                                <svg width="24" height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor"
+                                    stroke-width="1.5"
+                                    aria-hidden="true">
+                                    <circle cx="12" cy="12" r="9"/>
+                                    <path d="M12 7v5l3 2"/>
+                                </svg>
+
+                                <div>
+                                    <h4>Nos horaires</h4>
+
+                                    <p>Mardi au dimanche</p>
+                                    <p>6h30 — 19h30</p>
+                                    <p class="contact-muted">
+                                        Lundi : fermé
+                                    </p>
+                                </div>
+
+                            </div>
+
+                            <div class="contact-detail">
+
+                                <svg width="24" height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor"
+                                    stroke-width="1.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true">
+                                    <path d="M22 16.9v3a2 2 0 0 1-2.2 2
+                                        A19.8 19.8 0 0 1 3.1 5.2
+                                        2 2 0 0 1 5.1 3h3
+                                        a2 2 0 0 1 2 1.7l.5 3
+                                        a2 2 0 0 1-.6 2.1l-1.3 1.3
+                                        a16 16 0 0 0 4.2 4.2l1.3-1.3
+                                        a2 2 0 0 1 2.1-.6l3 .5
+                                        a2 2 0 0 1 2.7 2Z"/>
+                                </svg>
+
+                                <div>
+                                    <h4>Nous joindre</h4>
+
+                                    <p>
+                                        <a href="tel:+33400000000">
+                                            04 00 00 00 00
+                                        </a>
+                                    </p>
+
+                                    <p>
+                                        <a href="mailto:contact@boulangerie-saint-michel.fr">
+                                            contact@boulangerie-saint-michel.fr
+                                        </a>
+                                    </p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <a
+                            class="contact-directions"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=12+rue+Saint-Michel+66000+Perpignan"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Préparer ma visite
+
+                            <svg width="18" height="18"
+                                viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="1.5"
+                                aria-hidden="true">
+                                <path d="M7 17 17 7M7 7h10v10"/>
+                            </svg>
+                        </a>
+
                     </div>
 
-                    <form class="contact-form" action="php/contact.php" method="post" novalidate>
-                        <div class="form-group">
-                            <label for="name">Nom</label>
-                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                    <!-- Formulaire de contact -->
+                    <form
+                        class="contact-form"
+                        action="php/contact.php"
+                        method="post"
+                    >
+
+                        <div class="contact-form-heading">
+                            <h3 class="contact-block-title">
+                                Écrivez-nous
+                            </h3>
+
+                            <p>
+                                Nous serons ravis de vous lire.
+                            </p>
                         </div>
 
                         <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                            <label for="name">Votre nom</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Nom et prénom"
+                                autocomplete="name"
+                                maxlength="100"
+                                required
+                            >
                         </div>
 
                         <div class="form-group">
-                            <label for="message">Message</label>
+                            <label for="email">
+                                Votre adresse e-mail
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="exemple@email.fr"
+                                autocomplete="email"
+                                maxlength="254"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                Votre message
+                            </label>
+
                             <textarea
-                                name="message"
                                 id="message"
+                                name="message"
                                 rows="5"
-                                placeholder="Votre message"
+                                maxlength="3000"
+                                placeholder="Comment pouvons-nous vous aider ?"
                                 required
                             ></textarea>
                         </div>
 
-                        <button type="submit" class="btn btn-primary">Envoyer</button>
+                        <!-- Protection antispam honeypot -->
+                        <div class="contact-honeypot" aria-hidden="true">
+                            <label for="website">
+                                Laisser ce champ vide
+                            </label>
+
+                            <input
+                                type="text"
+                                id="website"
+                                name="website"
+                                tabindex="-1"
+                                autocomplete="off"
+                            >
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary contact-submit"
+                        >
+                            <span>Envoyer mon message</span>
+
+                            <svg width="18" height="18"
+                                viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor"
+                                stroke-width="1.5"
+                                aria-hidden="true">
+                                <path d="M4 12h16M14 6l6 6-6 6"/>
+                            </svg>
+                        </button>
+
+                        <output
+                            id="form-feedback"
+                            class="form-feedback"
+                            aria-live="polite"
+                            aria-atomic="true"
+                        ></output>
+
                     </form>
 
-                    <!-- Message de confirmation -->
-                    <div id="form-feedback"></div>
-                    
                 </div>
+
             </div>
-         </section>
+        </section>
+
     </main>
 
-    <!-- Pied de page-->
-    <footer class="site-footer">
+   <!-- Pied de page -->
+   <footer class="site-footer">
         <div class="container">
+
             <div class="footer-grid">
 
-                <!-- Colonne 1 -->
-                <div class="footer-col">
-                    <h3>Boulangerie Saint-Michel</h3>
-                    <p>
-                        Boulangerie artisanale proposant pains, viennoiseries et pâtisseries
-                        faits maison chaque jour.
+                <!-- Identité de la maison -->
+                <div class="footer-brand">
+
+                    <a href="#" class="footer-logo"
+                    aria-label="Boulangerie Saint-Michel - Accueil">
+
+                        <img
+                            src="assets/images/branding/logo-primary-inverted.svg"
+                            alt="Boulangerie Saint-Michel"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </a>
+
+                    <p class="footer-brand-description">
+                        Le goût des choses simples,
+                        le plaisir du savoir-faire artisanal.
                     </p>
+
                 </div>
 
-                <!-- Colonne 2 -->
-                <div class="footer-col">
-                    <h4>Navigation</h4>
-                    <ul>
-                        <li><a href="#about">À propos</a></li>
-                        <li><a href="#products">Produits</a></li>
+                <!-- Navigation -->
+                <nav class="footer-column" aria-label="Navigation de pied de page">
+
+                    <h2 class="footer-title">Explorer</h2>
+
+                    <ul class="footer-links">
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#about">Notre maison</a></li>
+                        <li><a href="#products">Nos créations</a></li>
                         <li><a href="#gallery">Galerie</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
+
+                </nav>
+
+                <!-- Coordonnées -->
+                <div class="footer-column">
+
+                    <h2 class="footer-title">Nous trouver</h2>
+
+                    <address class="footer-address">
+                        <p>
+                            12 rue Saint-Michel<br>
+                            66000 Perpignan
+                        </p>
+
+                        <a href="tel:+33400000000">
+                            04 00 00 00 00
+                        </a>
+
+                        <a href="mailto:contact@boulangerie-saint-michel.fr">
+                            contact@boulangerie-saint-michel.fr
+                        </a>
+                    </address>
+
+                    <a href="#contact" class="footer-contact-link">
+                        Nous contacter
+
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </a>
+
                 </div>
 
-                <!-- Colonne 3 -->
-                <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>12 rue Saint-Michel</p>
-                    <p>66000 Perpignan</p>
-                    <p>04 00 00 00 00</p>
-                    <p>contact@boulangerie-saint-michel.fr</p>
+                <!-- Horaires -->
+                <div class="footer-column">
+
+                    <h2 class="footer-title">Nos horaires</h2>
+
+                    <div class="footer-hours">
+                        <p>Mardi au dimanche</p>
+                        <p class="footer-hours-time">6h30 — 19h30</p>
+                        <p class="footer-hours-closed">Lundi : fermé</p>
+                    </div>
+
                 </div>
+
             </div>
 
             <!-- Bas du footer -->
             <div class="footer-bottom">
-                
-                <p>&copy; 2026 Boulangerie Saint-Michel. Tous droits réservés.</p>
 
-                <!-- Signature -->
-                <div class="footer-signature">
-                    <span>Site réalisé par</span>
-                    <img src="assets/images/logo-ol.webp" alt="OL Creative Studio">
+                <div class="footer-copyright">
+                    <p>
+                        &copy; 2026 Boulangerie Saint-Michel.
+                        Tous droits réservés.
+                    </p>
                 </div>
 
+                <!-- Signature OL Creative Studio -->
+                <a
+                    href="https://olcreativestudio.fr"
+                    class="footer-credit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span>Design &amp; développement</span>
+
+                    <img
+                        src="assets/images/logo-ol.webp"
+                        alt="OL Creative Studio"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                </a>
+
+                <!-- Retour en haut -->
+                <a
+                    href="#"
+                    class="footer-back-top"
+                    aria-label="Retour en haut de page"
+                >
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M12 19V5"/>
+                        <path d="m5 12 7-7 7 7"/>
+                    </svg>
+                </a>
+
             </div>
-            
+
         </div>
     </footer>
 
-    <!-- Fichier JavaScript principal -->
-    <script src="js/main.js"></script>
+    <!-- JavaScript -->
+    <script src="js/navigation.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+    <script src="js/main.js" defer></script>
 </body>
 </html>
