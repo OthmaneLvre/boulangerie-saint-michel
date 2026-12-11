@@ -1,0 +1,18 @@
+/* Correction du débordement horizontal */
+
+.hero-layout {
+    grid-template-columns: minmax(0, 1.15fr)
+                           minmax(0, 0.85fr);
+}
+
+.hero-content,
+.hero-visual {
+    min-width: 0;
+}
+
+@media (max-width: 1100px) {
+
+    .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
